@@ -2,6 +2,8 @@
 
 ### Målpind: [Se målpind](https://github.com/GieraryHirr/Studieteknik/wiki/Målpind)
 
+### [My Burndown chart.](https://github.com/users/GieraryHirr/projects/1)
+
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
 * ![Øvelse 1](https://user-images.githubusercontent.com/73159640/184597803-0bd09d17-51dd-47a7-ac11-5f5d034f5919.PNG)
