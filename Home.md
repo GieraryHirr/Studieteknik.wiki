@@ -37,6 +37,9 @@ applikation).
 Mockup
 ![image](https://user-images.githubusercontent.com/73159640/185342513-d91c92d6-64ea-4e02-b34c-4d1e0b975edb.png)
 
+![image](https://user-images.githubusercontent.com/73159640/185344029-31a593f2-dc9e-4f77-b2a0-e148af375f8a.png)
+
+
 Wireframe hvis knap blev ikke tast eller tast forkert.
 ![image](https://user-images.githubusercontent.com/73159640/185337350-cd24a97d-af2c-4bf7-ab83-bb6bff135495.png)
 
