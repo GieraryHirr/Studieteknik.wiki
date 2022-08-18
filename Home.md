@@ -34,11 +34,19 @@ gennem en serie af vejledninger. (f.eks. itsLearning
 applikation).
 
 #Design
-Wireframe hvis knap blev ikke tast eller tast forkert
+Wireframe hvis knap blev ikke tast eller tast forkert.
 ![image](https://user-images.githubusercontent.com/73159640/185337350-cd24a97d-af2c-4bf7-ab83-bb6bff135495.png)
 
-Wireframe hvis knap blev tast korrekt
+Wireframe hvis knap blev tast korrekt.
 ![image](https://user-images.githubusercontent.com/73159640/185337683-3f9e2593-f94b-4cb6-a7a2-b88a2a79e610.png)
+
+Mockup hvis knap blev ikke tast eller tast forkert.
+![image](https://user-images.githubusercontent.com/73159640/185339221-fc61eef0-698d-4972-b814-7f8878064e1f.png)
+
+Mockup hvis knap blev tast korrekt.
+![image](https://user-images.githubusercontent.com/73159640/185339454-633a077c-3ccb-4301-b652-2e46d27c416d.png)
+
+
 
 
 
