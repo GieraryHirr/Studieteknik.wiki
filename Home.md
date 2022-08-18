@@ -34,6 +34,10 @@ gennem en serie af vejledninger. (f.eks. itsLearning
 applikation).
 
 #Design
+Mockup
+![image](https://user-images.githubusercontent.com/73159640/185340534-bece6765-88c5-4ff2-9857-dbdb942ff49f.png)
+
+
 Wireframe hvis knap blev ikke tast eller tast forkert.
 ![image](https://user-images.githubusercontent.com/73159640/185337350-cd24a97d-af2c-4bf7-ab83-bb6bff135495.png)
 
