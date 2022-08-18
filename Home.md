@@ -33,6 +33,14 @@ hvor brugerne bare selv må lære at bruge app’en
 gennem en serie af vejledninger. (f.eks. itsLearning
 applikation).
 
+#Design
+Wireframe hvis knap blev ikke tast eller tast forkert
+![image](https://user-images.githubusercontent.com/73159640/185337350-cd24a97d-af2c-4bf7-ab83-bb6bff135495.png)
+
+Wireframe hvis knap blev tast korrekt
+![image](https://user-images.githubusercontent.com/73159640/185337300-08beab7f-7676-4510-839c-09eeec29b2f7.png)
+
+
 
 
 
